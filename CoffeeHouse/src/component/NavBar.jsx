@@ -1,0 +1,45 @@
+
+import {links} from '../constant/index.js'
+import { icons } from '../assets/index.js'
+import { useMediaQuery } from 'react-responsive'
+import useDropDown from './context/store.js'
+const NavBar = () => {
+  const isMobile=useMediaQuery({query:'(max-width:1024px)'})
+  
+  const setDropDown=useDropDown(state=>state.handleDropDown)
+  return (
+    <div className='w-full  md:px-20 px-10 h-20  fixed overflow-hidden flex items-center z-100  '>
+      
+      <div className='md:w-full w-[90%] text-[24px] h-13 rounded-full bg-black   z-50 gap-10  flex  items-center '>
+      {/* web  icon or home */}
+      <div className='px-1  z-10 ml-5 flex group cursor-pointer '>
+        <img src={icons.cup} className='w-8 h-8 group-hover:animate-[anim_1.5s_linear_infinite] transition-transform group-hover:scale-120 duration-300 ' />
+        <h1 className='playball text-white transition-all group-hover:ml-5 group-hover:scale-120 duration-300'>Buna<span className='text-[#FCCF6E]'>Shop</span></h1>
+   
+      </div>
+      
+     
+      {/* links */}
+      <div className='flex justify-center w-full -ml-60 items-center gap-10'>
+      {
+        isMobile?'': links.map((item)=>(
+          <div key={item.name} className='group cursor-pointer flex flex-col'>
+          <p className='poppins text-white z-100' key={item.name}>{item.name}</p>
+          <span className=' relative w-0 h-0.5 transition-all group-hover:w-full bg-white rounded-lg duration-300'></span>
+          </div>
+        ))
+        
+      }
+        {
+        isMobile?<img onClick={setDropDown}  src={icons.menu} className='w-8 h-8 cursor-pointer ml-[85%] ' />:''
+      }
+      
+    
+      </div>
+    
+      </div>
+    </div>
+  )
+}
+
+export default NavBar
