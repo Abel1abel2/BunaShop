@@ -23,10 +23,10 @@ const Hero = () => {
         </div>:''
       }
     {/* headline,subli ne and button */}
-      <div className=' min-h-60 lg:min-h-80'>
+      <div className=' min-h-50 lg:min-h-80 '>
         
-        <h1 className='relative lg:top-10 top-30 lg:left-0 md:left-15 playfairDisplay  lg:text-[32px] text-[20px] text-white font-extrabold lg:text-[48px]  lg:w-130 w-70'>Best Coffe House  with Best <span className='text-[#FCCF6E]'>Flavour</span></h1>
-        <p className='poppins text-white lg:w-110 lg:left-0  md:left-15  text-[12px] lg:text-[15px] w-90 relative  top-31 lg:top-11'>welcome to Bunashop we provide fresh coffee made in the house.it make you to miss your home coffee</p>
+        <h1 className='relative lg:top-10 top-40 lg:left-0 md:left-15 left-10 playfairDisplay  lg:text-[32px] text-[18px] text-white font-extrabold lg:text-[48px]  lg:w-130 w-70'>Best Coffe House  with Best <span className='text-[#FCCF6E]'>Flavour</span></h1>
+        <p className='poppins text-white lg:w-110 lg:left-0  md:left-15 left-10  text-[11px] lg:text-[15px] w-60 relative  top-43 lg:top-11'>welcome to Bunashop we provide fresh coffee made in the house.it make you to miss your home coffee</p>
         <Button />
 
         <BeanIcon />
