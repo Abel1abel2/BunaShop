@@ -8,8 +8,8 @@ const BeanIcon = () => {
     <>
     { 
         Array.from({length:6},(_,index)=>(
-            <div key={index}>
-            <img style={{left:posX[index],top:posY[index],transform:`rotate(${rotation[index]}deg)`}}  className='md:block  md:absolute hidden opacity-30    w-25 h-27 ' src={icons.bean}  alt='no image'/>
+            <div  key={index}>
+            <img style={{left:posX[index],top:posY[index],transform:`rotate(${rotation[index]}deg)`}}  className='lg:block  lg:absolute hidden opacity-30    w-25 h-27 ' src={icons.bean}  alt='no image'/>
             </div>
         ))
     }

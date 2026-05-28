@@ -18,7 +18,7 @@ const ShopLight = () => {
   position={[0, 3, 5]}
   rotation={[Math.PI*-0.5,0,0]} 
 />
-<pointLight position={[0,-4,0]} intensity={50} color="#ff0000" />
+<pointLight position={[0,-3,0]} intensity={50} color="#ff0000" />
  
    </>
   )

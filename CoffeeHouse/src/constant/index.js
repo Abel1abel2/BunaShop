@@ -65,13 +65,13 @@ export const service=[
         img:drink
     },
       {
-        title:'Effortless Harvest. Zero Waste.',
-        description:'We treat the harvest as a cycle, not a extraction. Our "Ease-of-Harvest" philosophy uses natural canopy management to make picking intuitive and gentle on the environment.',
+        title:'Effortless Harvest.',
+        description:'We treat the harvest as a cycle, not a extraction. Our "Ease-of-Harvest" philosophy uses natural canopy management to make picking intuitive.',
         img:harvest
     },
      {
         title:'Roasted for Wellness.',
-        description:'We don’t just roast for flavor; we roast for vitality. Our precision-controlled thermal profiles maximize the retention of Chlorogenic Acids (CGAs)—the natural antioxidants found in green coffee.',
+        description:'We don’t just roast for flavor; we roast for vitality. Our precision-controlled thermal profiles maximize the retention of Chlorogenic Acids (CGAs).',
         img:spresso
     }
     

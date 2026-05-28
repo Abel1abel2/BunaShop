@@ -8,11 +8,12 @@ const NavBar = () => {
   
   const setDropDown=useDropDown(state=>state.handleDropDown)
   return (
-    <div className='w-full  md:px-20 px-10 h-20  fixed overflow-hidden flex items-center z-100  '>
+    <div className='w-full  md:px-10 px-10 h-20  fixed overflow-hidden flex items-center justify-center z-100   '>
       
-      <div className='md:w-full w-[90%] text-[24px] h-13 rounded-full bg-black   z-50 gap-10  flex  items-center '>
+      <div className='md:w-[60%]   w-[85%] text-[24px] h-13 rounded-full bg-black   z-50   flex items-center justify-around '>
+       
       {/* web  icon or home */}
-      <div className='px-1  z-10 ml-5 flex group cursor-pointer '>
+      <div className='w-40  z-10  flex group cursor-pointer '>
         <img src={icons.cup} className='w-8 h-8 group-hover:animate-[anim_1.5s_linear_infinite] transition-transform group-hover:scale-120 duration-300 ' />
         <h1 className='playball text-white transition-all group-hover:ml-5 group-hover:scale-120 duration-300'>Buna<span className='text-[#FCCF6E]'>Shop</span></h1>
    
@@ -20,7 +21,7 @@ const NavBar = () => {
       
      
       {/* links */}
-      <div className='flex justify-center w-full -ml-60 items-center gap-10'>
+      <div className='flex   -ml-10 items-center gap-10'>
       {
         isMobile?'': links.map((item)=>(
           <div key={item.name} className='group cursor-pointer flex flex-col'>
@@ -36,9 +37,9 @@ const NavBar = () => {
       
     
       </div>
-    
-      </div>
     </div>
+      </div>
+
   )
 }
 

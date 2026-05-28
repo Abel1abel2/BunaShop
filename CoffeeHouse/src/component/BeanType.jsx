@@ -17,10 +17,11 @@ const BeanType = () => {
         scrub:1.5,
         pin:true,
         start:'top-=90 top',
-        end:'top+=1500 bottom',
+        end:'top+=1600 bottom-=100',
         anticipatePin:true,
         fastScrollEnd:true,
         invalidateOnRefresh:true,
+
        
      
       }
@@ -28,7 +29,7 @@ const BeanType = () => {
     })
     const boxes=gsap.utils.toArray('.productCard')
     boxes.forEach((box)=>{
-      const randomRotation=gsap.utils.random(-35,35)
+      const randomRotation=gsap.utils.random(-25,25)
       const randomY=gsap.utils.random(-50,50)
       const randomOffset=gsap.utils.random(-100,100)
       gsap.to(box,{
@@ -49,26 +50,30 @@ const BeanType = () => {
     })
   },{scope:containRef})
   return (
-    <div ref={containRef} className='overflow-hidden mt-80 relative'>
-    <div className='w-[50%] z-10 h-20 bg-white/50 rounded-bl-[100px] rounded-br-[100px]  absolute ml-[350px]  '>
-    <h1 className='text-[#591C03] text-4xl ml-[300px] mt-[20px]'>Our Product</h1>
+    <div ref={containRef} className='overflow-hidden   '>
+    
+    <div className='lg:w-[50%] w-[70%] z-10 lg:h- h-15 bg-white/50 rounded-bl-[100px] rounded-br-[100px]  absolute items-center lg:left-[25%] left-[15%]  '>
+    <h1 className='text-[#591C03] lg:text-4xl text-xl text-center relative top-3'>Our Product</h1>
     </div>
-    <div ref={scrollCard}  className='w-[250vw] px-[10vw] relative  h-screen  bg-[#FCCF6E]  flex space-x-20 '>
-   
+
+
+    
+    <div ref={scrollCard}  className='w-[250vw] px-[10vw] relative   h-screen  bg-[#FCCF6E]  flex space-x-50 '>
     {
         order.map((item)=>(
-    <div key={item.title} className='productCard bg-[#C7C6C3]/40 rounded-lg w-[290px] h-[60%] mt-[180px] border-5 border-[#7A2D0D]'>
+    <div key={item.title} className='productCard bg-[#C7C6C3]/40 rounded-lg lg:w-[290px] w-[150px] lg:h-[55%] h-[40%]  relative lg:top-50 top-35  lg:left-70 left-15 border-5 border-[#7A2D0D]'>
         <div>
-        <img className='h-70 w-[100%]' src={item.img} />
+        <img className='lg:h-70 h-40 w-[100%]' src={item.img} />
         </div>
-        <div className='px-10 py-5 '>
-          <h1 className='text-xl w-55'>{item.title}</h1>
+        <div >
+          <h1 className='lg:text-xl text-[12px] w-55 lg:text-center text-left relative left-2'>{item.title}</h1>
         </div>
         <div className='px-10 -mt-2 '>
-        <div className='w-50 h-10 bg-[#862802] rounded-lg py-1 cursor-pointer'>
-          <span className='text-white  ml-15  '>Order Now</span>
+        <div className='lg:w-[75%] w-[65%] lg:h-10 h-8 bg-[#862802] rounded-lg relative top-3 left-5 cursor-pointer text-center '>
+          <span className='text-white lg:text-[16px] text-[12px]  align-middle'>Order Now</span>
         </div>
         </div>
+        
     </div>
         ))
     }

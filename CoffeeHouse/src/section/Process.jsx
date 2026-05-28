@@ -21,13 +21,15 @@ const Process = () => {
         start:'top center',
         end:'bottom center',
         scrub:1.5,
-          fastScrollEnd:true,
+        fastScrollEnd:true,
+ 
         
      
       
      
       }
     })
+    
     const images=gsap.utils.toArray('.imgClass')
     images.forEach((img)=>{
       gsap.fromTo(img,{
@@ -40,6 +42,7 @@ const Process = () => {
           end:'bottom center',
           scrub:1.5,
            fastScrollEnd:true,
+         
          
        
        
@@ -60,10 +63,11 @@ const Process = () => {
         autoAlpha:1,
         scrollTrigger:{
         trigger:card,
-        start:'top+=80 center',
-        end:'bottom-=150 center',
+        start:'top+=150 center',
+        end:'bottom center',
         scrub:1.5,
-          fastScrollEnd:true,
+        fastScrollEnd:true,
+      
      
       
         }
@@ -79,10 +83,10 @@ const Process = () => {
   return (
 
     <div className='w-full h-400 md:px-10 md:py-5 '>
-      <div className='white-div w-full flex -space-x-10  h-full bg-white'>
+      <div className='white-div w-full flex -space-x-10 h-full '>
       
       {/*the 3d part*/}
-      {isMobile?'':  <div className='cupContainer h-full w-full '>
+      {isMobile?'':  <div className='cupContainer h-full w-full rounded-xl bg-[#311205]/10'>
         <CupSection />
       </div>}
     
@@ -90,13 +94,13 @@ const Process = () => {
     {/*the timeline*/}
 
 
-      <div className='h-full w-full  '>
-        <div className='h-full w-full  '>
-        <div className='timeline  w-2 h-full bg-[#7A2D0D] mt-10 ml-[10%] md:ml-[50%] rounded-lg'></div>
-        <div className='h-full w-full flex flex-col   -mt-320 space-y-80 ml-1 md:ml-[36%] lg:ml-[42%]'>
-              <img className='imgClass  z-10 w-20 h-20  ' src={process[0].img} />
-              <img className='imgClass z-10  w-20 h-20 ' src={process[1].img} />
-              <img className='imgClass z-10  w-20 h-20 ' src={process[2].img} />
+      <div className='h-full lg:w-full w-[30%]    '>
+        <div className='h-full w-full '>
+        <div className='timeline  w-2 h-[1500px] bg-[#7A2D0D] relative  top-20 left-[50%] md:ml-[50%] rounded-lg'></div>
+        <div className=' w-full min-h-[1600px]  flex flex-col  relative -top-380 items-center  justify-around  '>
+              <img className='imgClass  z-10 lg:w-20 lg:h-20 w-14 h-14  ' alt='yor img not working' src={process[0].img} />
+              <img className='imgClass z-10  lg:w-20 lg:h-20 w-14 h-14 ' src={process[1].img} />
+              <img className='imgClass z-10  lg:w-20 lg:h-20 w-14 h-14 ' src={process[2].img} />
         </div>
         </div>
       
@@ -108,35 +112,35 @@ const Process = () => {
 
 
       {/*the process*/}
-    <div className='h-full w-full py-50   flex flex-col justify-between'>
-        <div className='cardClass w-[95%] md:w-[80%] h-62.5  bg-[#311205] overflow-y-hidden rounded-t-3xl rounded-br-3xl text-white md:px-10 py-10 px-5  ring-3 ring-black/10 shadow-xl '>
-    <h1 className='md:text-3xl text-2xl'>
+    <div className='h-full lg:w-full  w-[70%]  flex flex-col justify-around bg-[#311205]/10'>
+        <div className='cardClass lg:w-[90%] md:w-[250px]  w-[230px]  lg:min-h-[250px] min-h-[200px]  bg-[#311205]   rounded-t-3xl rounded-br-3xl text-white md:px-10 py-10 px-5  ring-3 ring-black/10 shadow-xl  relative top-20 md:left-2 lg:left-5 left-5 flex flex-col items-center justify-center  '>
+    <h1 className='md:text-3xl text-xl relative -top-5'>
           {
             process[0].title
           }
           </h1>
-          <p className='mb-1 mt-8 '>
+          <p className='mb-1 mt-8 font-light lg:w-60 md:w-50 w-40  text-[12px] lg:text-[16px] relative top-3'>
             {process[0].description}
           </p>
         </div>
-        <div className='cardClass overflow-y-hidden  w-[95%] md:w-[80%] h-[250px] bg-[#311205] rounded-t-3xl rounded-br-3xl text-white md:px-10 py-10 px-5 ring-3 ring-black/10 shadow-xl'>
-          <h1 className='md:text-3xl text-2xl'>
+        <div className='cardClass  lg:w-[90%] md:w-[250px]  w-[230px] lg:min-h-[250px] min-h-[200px] bg-[#311205] rounded-t-3xl rounded-br-3xl text-white md:px-10 py-10 px-5 ring-3 ring-black/10 shadow-xl  relative  md:left-2 lg:left-5 left-5 top-20 flex flex-col justify-center items-center  '>
+          <h1 className='md:text-3xl text-xl -top-5'>
           {
             process[1].title
           }
           </h1>
-          <p className='mb-1 mt-8  '>
-            {process[1].description}
+            <p className='mb-1 mt-8 font-light lg:w-60 md:w-50 w-45  text-[12px] lg:text-[16px] relative top-3'>
+              {process[1].description}
           </p>
-        </div>
-        <div className='cardClass overflow-y-hidden  w-[95%] md:w-[80%] h-[250px] bg-[#311205] rounded-t-3xl rounded-br-3xl text-white md:px-10 py-10 px-5  ring-3 ring-black/10 shadow-xl '>
-          <h1 className='md:text-3xl text-2xl'>
+        </div> 
+        <div className='cardClass  lg:w-[90%] md:w-[250px]  w-[230px] lg:min-h-[250px] min-h-[200px] bg-[#311205] rounded-t-3xl rounded-br-3xl text-white md:px-10 py-10 px-5 ring-3 ring-black/10 shadow-xl  relative  md:left-2 lg:left-5 left-5 top-20 flex flex-col justify-center items-center  '>
+          <h1 className='md:text-3xl text-xl -top-5'>
           {
             process[2].title
           }
           </h1>
-          <p className='mb-1 mt-8  '>
-            {process[2].description}
+        <p className='mb-1 mt-8 font-light lg:w-60 md:w-50 w-45   text-[12px] lg:text-[16px] relative top-3'>
+              {process[2].description}
           </p>
         </div>
 </div>

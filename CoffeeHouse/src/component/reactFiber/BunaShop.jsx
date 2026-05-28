@@ -11,7 +11,10 @@ const BunaShop = () => {
  
        
         <ShopLight/>
-        <Jebena scale={12} position={[0,-2,0]} />
+   <Jebena scale={10} position={[0,-1,0]} />
+    <OrbitControls enableZoom={false} enablePan={false} />
+    
+
       
     </Canvas> 
   )
