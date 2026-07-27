@@ -3,7 +3,7 @@ import { useGLTF, useAnimations } from '@react-three/drei'
 import * as THREE from 'three'
 export function BunaModel(props) {
   const group = useRef()
-  const { nodes, materials, animations } = useGLTF('/glb/BunaShop.glb')
+  const { nodes, materials, animations } = useGLTF('/glb/new.glb')
   const { actions } = useAnimations(animations, group)
  
   useEffect(()=>{
@@ -27,84 +27,84 @@ export function BunaModel(props) {
           castShadow
           receiveShadow
           geometry={nodes.table.geometry}
-          material={materials['Wood 124']}
+          material={materials['Wood 124.001']}
           position={[0.329, 1.93, 2.264]}
           scale={[1.639, 0.027, 0.663]}
         />
         <group name="coffeeLiquid" position={[0.329, 2.09, 2.241]} scale={[0.582, 0.242, 0.565]}>
           <mesh
-            name="Cube001"
+            name="Cube004"
             castShadow
             receiveShadow
-            geometry={nodes.Cube001.geometry}
-            material={materials['Material.004']}
+            geometry={nodes.Cube004.geometry}
+            material={materials['Material.007']}
           />
           <mesh
-            name="Cube001_1"
+            name="Cube004_1"
             castShadow
             receiveShadow
-            geometry={nodes.Cube001_1.geometry}
-            material={materials['Material.001']}
+            geometry={nodes.Cube004_1.geometry}
+            material={materials['Material.008']}
           />
           <mesh
-            name="Cube001_2"
+            name="Cube004_2"
             castShadow
             receiveShadow
-            geometry={nodes.Cube001_2.geometry}
-            material={materials['Material.003']}
+            geometry={nodes.Cube004_2.geometry}
+            material={materials['Material.009']}
           />
           <mesh
-            name="Cube001_3"
+            name="Cube004_3"
             castShadow
             receiveShadow
-            geometry={nodes.Cube001_3.geometry}
-            material={materials['Material.002']}
+            geometry={nodes.Cube004_3.geometry}
+            material={materials['Material.010']}
           />
         </group>
         <group name="Plane" position={[1.012, 4.223, 3.174]} scale={0}>
           <mesh
-            name="Plane_1"
+            name="Plane001"
             castShadow
             receiveShadow
-            geometry={nodes.Plane_1.geometry}
-            material={materials.front}
+            geometry={nodes.Plane001.geometry}
+            material={materials['front.001']}
           />
           <mesh
-            name="Plane_2"
+            name="Plane001_1"
             castShadow
             receiveShadow
-            geometry={nodes.Plane_2.geometry}
-            material={materials.back}
+            geometry={nodes.Plane001_1.geometry}
+            material={materials['back.001']}
           />
           <mesh
-            name="Plane_3"
+            name="Plane001_2"
             castShadow
             receiveShadow
-            geometry={nodes.Plane_3.geometry}
-            material={materials.Material}
+            geometry={nodes.Plane001_2.geometry}
+            material={materials['Material.011']}
           />
         </group>
         <group name="Circle045" position={[-0.411, 3.333, 2.984]} scale={0}>
           <mesh
-            name="Circle021"
+            name="Circle001"
             castShadow
             receiveShadow
-            geometry={nodes.Circle021.geometry}
-            material={materials.cup}
+            geometry={nodes.Circle001.geometry}
+            material={materials['cup.001']}
           />
           <mesh
-            name="Circle021_1"
+            name="Circle001_1"
             castShadow
             receiveShadow
-            geometry={nodes.Circle021_1.geometry}
-            material={materials.label}
+            geometry={nodes.Circle001_1.geometry}
+            material={materials['label.001']}
           />
           <mesh
-            name="Circle021_2"
+            name="Circle001_2"
             castShadow
             receiveShadow
-            geometry={nodes.Circle021_2.geometry}
-            material={materials['Material.005']}
+            geometry={nodes.Circle001_2.geometry}
+            material={materials['Material.012']}
           />
         </group>
         <group
@@ -113,18 +113,18 @@ export function BunaModel(props) {
           rotation={[0.848, -1.063, 1.673]}
           scale={0.057}>
           <mesh
-            name="Circle044"
+            name="Circle002"
             castShadow
             receiveShadow
-            geometry={nodes.Circle044.geometry}
-            material={materials.COFFEETOP}
+            geometry={nodes.Circle002.geometry}
+            material={materials['COFFEETOP.001']}
           />
           <mesh
-            name="Circle044_1"
+            name="Circle002_1"
             castShadow
             receiveShadow
-            geometry={nodes.Circle044_1.geometry}
-            material={materials.CoffeeBottom}
+            geometry={nodes.Circle002_1.geometry}
+            material={materials['CoffeeBottom.001']}
           />
         </group>
       </group>
@@ -132,4 +132,4 @@ export function BunaModel(props) {
   )
 }
 
-useGLTF.preload('/glb/BunaShop.glb')
+useGLTF.preload('/glb/new.glb')
